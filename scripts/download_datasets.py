@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 HF_DATASETS = {
+    "ntnu-arl": "ntnu-arl/underwater-datasets",
     "afrl-svin2": "afrl-uw/stereo-vi-underwater-dataset",
     "uwbench": "da1018/UWBench",
     "suim": "SatwikKambham/suim",
