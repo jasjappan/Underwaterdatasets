@@ -41,8 +41,48 @@ A curated index of public underwater datasets for **Visual-Inertial Odometry (VI
 
 ---
 
-## 3. Useful Aggregators & Downloaders
+## 3. Underwater Sonar Datasets
 
+### Forward-Looking Sonar (FLS / MFLS)
+
+| Dataset | Sonar / Platform | Contents & Task | Where to Get It |
+| :--- | :--- | :--- | :--- |
+| **ARACATI (2014 / 2017)** | Teledyne BlueView P900-130 on Seabotix ROV | Acoustic images + DGPS, compass, USBL trajectories (SLAM, registration, place recognition) | Paper / GitHub |
+| **UATD** | Tritech Gemini 1200ik (MFLS) | 9,000+ images, bounding boxes across 10 target classes (cubes, cylinders, tyres, etc.) | [GitHub (`cabinx/UATD_dataset`)](https://github.com/cabinx/UATD_dataset) / Kaggle |
+| **MFLS2oT** | Multibeam FLS | 50 videos, 15,000+ frames for single-object tracking | [GitHub (`phan1007/MFLS2oT`)](https://github.com/phan1007/MFLS2oT) |
+| **Marine Debris FLS** | ARIS Explorer 3000 (Nessie AUV / tank) | Thousands of grayscale FLS images with pixel-level segmentation masks for marine debris | Paper / Heriot-Watt |
+| **Oculus FLS Detection & Segmentation** | Oculus M1200d | Object detection & segmentation (victims, boats, planes) in PASCAL VOC format | [Detection](https://github.com/XingYZhu/Forward-looking-Sonar-Detection-Dataset) / [Segmentation](https://github.com/XingYZhu/Forward-looking-Sonar-Segmentation-Dataset) |
+| **Mines & Debris FLS** | FLS sonograms | 11 underwater mine & debris classes in YOLO format | GitHub / Kaggle |
+
+### Synthetic Aperture Sonar (SAS)
+
+| Dataset | Sonar / Platform | Contents & Task | Where to Get It |
+| :--- | :--- | :--- | :--- |
+| **SASSED** | High-frequency single-channel SAS (NSWC PCD) | Complex-valued `1001×1001` SAS snippets (HDF5) with hand-segmented seafloor masks (sand, mud, seagrass, rock, ripples) | Mendeley Data (*Synthetic Aperture Sonar Seabed Environment Dataset*) |
+| **SCTD** *(SAS / SSS)* | Real-measured multi-frequency (e.g., 240 kHz, 450 kHz) | Thousands of target snippets (ships, aircraft, human targets) across varying seabed types & burial states | Paper / GitHub |
+
+### Side-Scan Sonar (SSS)
+
+| Dataset | Sonar / Platform | Contents & Task | Where to Get It |
+| :--- | :--- | :--- | :--- |
+| **DeeperSense Seafloor Scan** | Side-Scan Sonar | Hundreds of thousands of waterfall image patches for self-supervised pretraining & seafloor segmentation | Zenodo / [GitHub (`DeeperSense/deepersense-seafloorscan`)](https://github.com/DeeperSense/deepersense-seafloorscan) |
+| **SeabedObjects-KLSG** | Side-Scan Sonar | Target recognition across shipwrecks, aircraft, mines, and seafloor textures | Paper / ResearchGate |
+| **SubPipe** | Side-scan sonar + cameras + INS/DVL on LAUV | Pipeline inspection with side-scan sonar object detection + 6-DOF trajectory | [GitHub (`remaro-network/SubPipe-dataset`)](https://github.com/remaro-network/SubPipe-dataset) / Zenodo |
+| **NNSSS** | Side-Scan Sonar (UTM-CSIC) | Multi-class seafloor segmentation (rock, sand, other) with sample real-world data | [GitHub (`aburguera/NNSSS`)](https://github.com/aburguera/NNSSS) |
+
+### Multibeam Echosounder (MBES) & Mechanically Scanned (MSIS)
+
+| Dataset | Sonar / Platform | Contents & Task | Where to Get It |
+| :--- | :--- | :--- | :--- |
+| **SOLAQUA** | Multibeam sonar + DVL + USBL + cameras on BlueROV2 | Aquaculture net-pen inspection trajectories in ROS bags | SINTEF Ocean / [`awesome_slam_dataset_downloaders`](https://github.com/olayasturias/awesome_slam_dataset_downloaders) |
+| **Underwater Caves (Cala Viuda)** | 2× MSIS + DVL + IMU + camera on Sparus AUV | Confined cave SLAM trajectories (ROS bags) | [CIRS / UdG](https://cirs.udg.edu/caves-dataset/) |
+| **INFOMAR / EU Open Data MBES** | Survey ship MBES | Large-scale public bathymetry & water-column datasets for 3D mapping / MBES-SLAM | EU Open Data Portal / INFOMAR |
+
+---
+
+## 4. Useful Aggregators & Downloaders
+
+* [`remaro-network/OpenSonarDatasets`](https://github.com/remaro-network/OpenSonarDatasets) — Community-curated directory categorizing open-source FLS, SSS, SAS, and MBES datasets.
 * [`olayasturias/awesome_slam_dataset_downloaders`](https://github.com/olayasturias/awesome_slam_dataset_downloaders) — Automated download scripts for AQUALOC, SubPipe, SOLAQUA, and EiffelTower.
 * [`youngguncho/awesome-slam-datasets`](https://github.com/youngguncho/awesome-slam-datasets) — Indexed catalog of underwater AUV/ROV SLAM datasets.
 * [`Voxel51/NTNU-Underwater-Multicam`](https://huggingface.co/datasets/Voxel51/NTNU-Underwater-Multicam) — FiftyOne-packaged mirror of the NTNU multi-camera dataset for visualization and filtering.
